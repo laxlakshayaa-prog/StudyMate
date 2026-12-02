@@ -1,0 +1,149 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>StudyMate - Smart Study Planner</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>StudyMate</h1>
+        <p>Your Smart Study Planner</p>
+    </header>
+
+    <main class="container">
+
+        <section class="welcome">
+            <h2>Welcome to StudyMate!</h2>
+            <p>Plan your studies. Track your progress. Achieve your goals.</p>
+        </section>
+
+        <section class="dashboard">
+
+            <div class="card">
+                <h3>Total Tasks</h3>
+                <p id="totalTasks">0</p>
+            </div>
+
+            <div class="card">
+                <h3>Completed Tasks</h3>
+                <p id="completedTasks">0</p>
+            </div>
+
+            <div class="card">
+                <h3>Pending Tasks</h3>
+                <p id="pendingTasks">0</p>
+            </div>
+
+        </section>
+
+        <section class="task-section">
+
+            <h2>Add a Study Task</h2>
+
+            <form id="taskForm">
+
+                <label for="taskName">Task Name</label>
+                <input
+                    type="text"
+                    id="taskName"
+                    placeholder="Enter your study task"
+                    required
+                >
+
+                <label for="subject">Subject</label>
+                <input
+                    type="text"
+                    id="subject"
+                    placeholder="Enter subject name"
+                    required
+                >
+
+                <label for="taskDate">Study Date</label>
+                <input
+                    type="date"
+                    id="taskDate"
+                    required
+                >
+
+                <button type="submit">Add Task</button>
+
+            </form>
+
+        </section>
+
+        <section class="task-list-section">
+
+            <h2>My Study Tasks</h2>
+
+            <div id="taskList">
+                <p class="empty-message">No study tasks added yet.</p>
+            </div>
+
+        </section>
+
+        <section class="progress-section">
+
+            <h2>Study Progress</h2>
+
+            <div class="progress-bar">
+                <div id="progressFill"></div>
+            </div>
+
+            <p id="progressText">0% completed</p>
+
+        </section>
+
+<section class="exam-section">
+    <h2>Exam Countdown</h2>
+
+    <label for="examName">Exam Name</label>
+    <input
+        type="text"
+        id="examName"
+        placeholder="Enter exam name"
+    >
+
+    <label for="examDate">Exam Date</label>
+    <input type="date" id="examDate">
+
+    <button id="saveExam">Save Exam</button>
+
+    <div id="examResult">
+        <p>No exam added yet.</p>
+    </div>
+</section>
+
+
+    </main>
+
+<section class="timer-section">
+    <h2>Study Timer</h2>
+
+    <div class="timer-display" id="timerDisplay">
+        25:00
+    </div>
+
+    <div class="timer-buttons">
+        <button id="startTimer">Start</button>
+        <button id="pauseTimer">Pause</button>
+        <button id="resetTimer">Reset</button>
+    </div>
+
+    <p id="timerMessage">Ready to focus?</p>
+</section>
+
+
+    <footer>
+        <p>StudyMate &copy; 2026 | Keep Learning, Keep Growing!</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
