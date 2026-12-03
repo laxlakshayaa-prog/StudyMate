@@ -5,7 +5,9 @@ A simple and user-friendly web application designed to help students organize th
 ## 🚀 Live Demo
 
 [Click here to visit StudyMate](https://laxlakshayaa-prog.github.io/StudyMate/)
+## 📸 Website Preview
 
+![StudyMate Screenshot](studymate.png)
 ## ✨ Features
 
 - 📝 Add and manage study tasks
